@@ -1398,10 +1398,9 @@ The project demonstrates how combining **RAG and multi-agent architecture** can 
 
 # 👩‍💻 Author
 
-**Shaily Yadav**
+**Devansh Yadav**
 
 B.Tech – Computer Science & Engineering
-Specialization: Artificial Intelligence & Machine Learning
 
 ### Skills Demonstrated
 
